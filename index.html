@@ -229,6 +229,18 @@
       <span class="t"><a href="https://github.com/Fahm12/ar-tafqeet">ar-tafqeet</a></span>
       <span class="d">Invoice and cheque amounts spelled in Arabic words with the agreement the language requires: 22 tests and a sweep over 1,000,001 integers with no exceptions and no digits in any output.</span>
     </li>
+    <li>
+      <span class="t"><a href="https://github.com/Fahm12/invoice-lines">Invoice line classifier</a></span>
+      <span class="d">Splits the lines of an Arabic invoice into title, header, item, totals and footer. A rule list written for 28 suppliers scores 1.000 on their held-out invoices and 0.596 on the next 12; the model that ships reads the line with the one above and below it and scores 0.968 on invoices it was trained near, 0.908 on 12 suppliers it never saw. 27 tests, demo: <a href="https://fahm12.github.io/invoice-lines/">fahm12.github.io/invoice-lines</a>.</span>
+    </li>
+    <li>
+      <span class="t"><a href="https://github.com/Fahm12/three-way-match">Three-way match</a></span>
+      <span class="d">Purchase order, goods receipt and invoice matched line by line: 1.000 on 28 planted invoices and on 28 with two exceptions at once. On the hostile set, where only the supplier's words for the same goods change, accuracy falls to 0.429 and 16 clean invoices are flagged as having no order. The repo keeps that set as a test. 11 tests.</span>
+    </li>
+    <li>
+      <span class="t"><a href="https://github.com/Fahm12/forecast-split-audit">How much a split flatters a forecast</a></span>
+      <span class="d">One demand model, one dataset, three splits: WAPE 0.769 on a random 80/20, 0.799 holding out the last 14 days of every SKU, 0.811 on a rolling-origin backtest. Then two leaked feature sets, to show what a split does and does not notice. 13 tests, dashboard: <a href="https://fahm12.github.io/forecast-split-audit/">fahm12.github.io/forecast-split-audit</a>.</span>
+    </li>
   </ul>
 </section>
 
