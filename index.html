@@ -212,51 +212,9 @@
   </article>
 </section>
 
-<section id="dashboards">
-  <h2>Live dashboards</h2>
-  <div class="dash">
-    <figure>
-      <a href="https://fahm12.github.io/retail-sales-forecasting/"><img src="forecast-dashboard.png" width="1200" height="1400" alt="Forecasting dashboard: pooled WAPE 0.718 for the shipped model against 0.889 for the best baseline, and a chart of WAPE by model." loading="lazy"></a>
-      <figcaption>Demand forecasting over 73 days: the shipped model against six baselines, then reorder points. <a href="https://fahm12.github.io/retail-sales-forecasting/">Open</a></figcaption>
-    </figure>
-    <figure>
-      <a href="https://fahm12.github.io/retail-sales-sql/"><img src="sql-dashboard.png" width="1100" height="3075" alt="SQL dashboard: units, SKUs and reorder counts at the top, then weekly units, ABC analysis and the top SKUs." loading="lazy"></a>
-      <figcaption>The same 73 days in SQL: star schema, ABC analysis and reorder points, with the query printed under every chart. <a href="https://fahm12.github.io/retail-sales-sql/">Open</a></figcaption>
-    </figure>
-  </div>
-</section>
-
 <section id="more">
   <h2>Also here</h2>
   <ul class="more">
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/arabic-sentiment">Arabic review sentiment</a></span>
-      <span class="d">Classifies Egyptian Arabic reviews as positive or negative: TF-IDF over words and 3&ndash;5 letter pieces with logistic regression, trained on 2,483 tweets from ASTD. Macro F1 0.798 on 497 held-out tweets, against 0.404 for always guessing the commonest class. 7 tests, and a demo that runs in the browser: <a href="https://fahm12.github.io/arabic-sentiment/">fahm12.github.io/arabic-sentiment</a>.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/car-price-regression">Car price regression</a></span>
-      <span class="d">Predicts a car's price from its specs on the UCI Automobile data, 201 cars. Median baseline MAE $4,854; linear regression $1,859 (R&sup2; 0.845); random forest $1,494 (R&sup2; 0.907). 12 tests, one of which holds the exported model to scikit-learn within 1e-6; demo: <a href="https://fahm12.github.io/car-price-regression/">fahm12.github.io/car-price-regression</a>.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/arabic-invoice-extractor">Arabic invoice extractor</a></span>
-      <span class="d">Arabic supplier invoice PDFs into validated JSON or a three-sheet Excel workbook, with every line, the VAT and the total checked against the invoice's own arithmetic; a total that does not add up blocks the file. FastAPI service, Docker image, 50 tests.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/pos-excel-reports">POS Excel reports</a></span>
-      <span class="d">One cash-register export into seven Excel sheets, with a verification block that ties every total back to the source export. 24 tests.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/retail-sales-sql">Retail sales in SQL</a></span>
-      <span class="d">Star schema, reorder-point view and ABC analysis over the same 73 days, with the SQL printed under every chart. No prices in the export, so this is a volume analysis, not a revenue one.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/ar-clean">ar-clean</a></span>
-      <span class="d">Arabic-Indic digits, money cells, five date layouts, harakat and alef/ya variants, read the way a person reads them. On a 1,000-row POS fixture a plain float()/strptime loader could not read 66.7% of the numeric cells or 35.2% of the dates; this reads all of them. 64 tests, no dependencies.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/ar-tafqeet">ar-tafqeet</a></span>
-      <span class="d">Invoice and cheque amounts spelled in Arabic words with the agreement the language requires: 22 tests and a sweep over 1,000,001 integers with no exceptions and no digits in any output.</span>
-    </li>
     <li>
       <span class="t"><a href="https://github.com/Fahm12/invoice-lines">Invoice line classifier</a></span>
       <span class="d">Splits the lines of an Arabic invoice into title, header, item, totals and footer. A rule list written for 28 suppliers scores 1.000 on their held-out invoices and 0.596 on the next 12; the model that ships reads the line with the one above and below it and scores 0.968 on invoices it was trained near, 0.908 on 12 suppliers it never saw. 27 tests, demo: <a href="https://fahm12.github.io/invoice-lines/">fahm12.github.io/invoice-lines</a>.</span>
@@ -264,10 +222,6 @@
     <li>
       <span class="t"><a href="https://github.com/Fahm12/three-way-match">Three-way match</a></span>
       <span class="d">Purchase order, goods receipt and invoice matched line by line: 1.000 on 28 planted invoices and on 28 with two exceptions at once. On the hostile set, where only the supplier's words for the same goods change, accuracy falls to 0.429 and 16 clean invoices are flagged as having no order. The repo keeps that set as a test. 11 tests.</span>
-    </li>
-    <li>
-      <span class="t"><a href="https://github.com/Fahm12/forecast-split-audit">How much a split flatters a forecast</a></span>
-      <span class="d">One demand model, one dataset, three splits: WAPE 0.769 on a random 80/20, 0.799 holding out the last 14 days of every SKU, 0.811 on a rolling-origin backtest. Then two leaked feature sets, to show what a split does and does not notice. 13 tests, dashboard: <a href="https://fahm12.github.io/forecast-split-audit/">fahm12.github.io/forecast-split-audit</a>.</span>
     </li>
   </ul>
 </section>
