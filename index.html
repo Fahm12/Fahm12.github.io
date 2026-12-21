@@ -127,7 +127,7 @@
     <a href="https://github.com/Fahm12">GitHub</a>
     <a href="https://www.linkedin.com/in/fahmy-waleed/">LinkedIn</a>
     <a href="mailto:fahmyw194@gmail.com">fahmyw194@gmail.com</a>
-    <a href="Fahmy-Waleed-AI-Engineer-CV-en.pdf">CV (PDF)</a>
+    <a href="Fahmy-Waleed-Data-Analyst-CV-en.pdf">CV (PDF)</a>
   </p>
 </header>
 
@@ -170,17 +170,17 @@
   </article>
 
   <article class="card">
-    <h3><a href="https://github.com/Fahm12/retail-sales-forecasting">Retail demand forecasting</a></h3>
-    <p class="what">Daily demand per SKU from a distributor's own anonymised exports, benchmarked against honest baselines, then turned into reorder points beside the levels the business already stores.</p>
+    <h3><a href="https://github.com/Fahm12/retail-real">Retail demand forecasting on real invoices</a></h3>
+    <p class="what">A year of a UK wholesaler's real invoices, and the question a buyer actually asks: how much of each product to reorder. The model is scored against the rules a person would use by hand, on a backtest that never lets a fold see its own answer.</p>
     <div class="stats">
-      <div class="stat"><b>0.718</b><span>WAPE, vs 0.906</span></div>
-      <div class="stat"><b>20.8%</b><span>lower error</span></div>
-      <div class="stat"><b>60 SKUs</b><span>73 days</span></div>
-      <div class="stat"><b>28</b><span>tests</span></div>
+      <div class="stat"><b>0.938</b><span>WAPE, vs 1.003</span></div>
+      <div class="stat"><b>6.5%</b><span>lower error</span></div>
+      <div class="stat"><b>100 products</b><span>374 days</span></div>
+      <div class="stat"><b>6</b><span>tests</span></div>
     </div>
-    <p class="basis">Against the best baseline (<code>ma7</code>) over a rolling-origin backtest; 16.1% lower error on the untouched holdout window.</p>
-    <p class="limits"><em>Limits</em>73 days and two folds; shipped units are not demand, and 36.7% of the panel is zero; the model under-forecasts total volume by 0.26.</p>
-    <p class="repo"><a href="https://github.com/Fahm12/retail-sales-forecasting">Repository</a><a href="https://fahm12.github.io/retail-sales-forecasting/">Live dashboard</a></p>
+    <p class="basis">Against the best simple rule (28-day mean) over a six-fold rolling-origin backtest. On weekly totals, which is the decision a buyer makes, an 8-week average matches the model (0.5874 against 0.5877), and the README says so.</p>
+    <p class="limits"><em>Limits</em>One year and one retailer, with no promotions, prices or stock-outs in the data; the top 100 products by volume only; the model under-forecasts total volume by 0.21.</p>
+    <p class="repo"><a href="https://github.com/Fahm12/retail-real">Repository</a></p>
   </article>
 </section>
 
@@ -249,7 +249,7 @@
   <p><a href="mailto:fahmyw194@gmail.com">fahmyw194@gmail.com</a><br>
   <a href="https://www.linkedin.com/in/fahmy-waleed/">linkedin.com/in/fahmy-waleed</a><br>
   <a href="https://github.com/Fahm12">github.com/Fahm12</a></p>
-  <p>CV: <a href="Fahmy-Waleed-AI-Engineer-CV-en.pdf">English, one page (PDF)</a></p>
+  <p>CV: <a href="Fahmy-Waleed-Data-Analyst-CV-en.pdf">English, one page (PDF)</a></p>
 </section>
 
 <footer>
