@@ -156,6 +156,20 @@
   </article>
 
   <article class="card">
+    <h3><a href="https://github.com/Fahm12/arabic-docs">Arabic document assistant</a></h3>
+    <p class="what">Ask a question in Arabic and get the passage that answers it, with the article and section it came from. It runs in the browser from one static index: no server, no API key, no model to trust.</p>
+    <div class="stats">
+      <div class="stat"><b>0.974</b><span>hit@1, vs 0.821</span></div>
+      <div class="stat"><b>1.000</b><span>hit@3</span></div>
+      <div class="stat"><b>143 articles</b><span>2,649 passages</span></div>
+      <div class="stat"><b>8</b><span>tests</span></div>
+    </div>
+    <p class="basis">39 hand-written questions over Arabic Wikipedia, against plain keyword overlap on the same corpus: hit@1 0.821, hit@3 0.897, MRR 0.855. BM25 scores 0.974, 1.000 and 0.987. The gap is the ranking method, and every article keeps its revision id so the scored text can be checked.</p>
+    <p class="limits"><em>Limits</em>Word matching only, so a synonym the passage never uses will miss; the questions share wording with the article titles, which flatters every retriever on the set; 143 articles is enough to show the ranking difference, not a production hit rate.</p>
+    <p class="repo"><a href="https://github.com/Fahm12/arabic-docs">Repository</a><a href="https://fahm12.github.io/arabic-docs/">Live demo</a></p>
+  </article>
+
+  <article class="card">
     <h3><a href="https://github.com/Fahm12/bank-reconciliation">Bank statement reconciliation</a></h3>
     <p class="what">Matches a bank statement export against the accounting ledger and explains every line that does not match: late posting, shortened vendor names, empty references, the same amount paid twice.</p>
     <div class="stats">
