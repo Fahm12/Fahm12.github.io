@@ -212,6 +212,20 @@
   </article>
 </section>
 
+  <article class="card">
+    <h3><a href="https://github.com/Fahm12/bank-call-list">Who to call next, on a real bank campaign</a></h3>
+    <p class="what">A call centre has more clients than calls. This ranks the list and measures the ranking against the two things a team already does: call in whatever order the list is in, and call the people who said yes last time.</p>
+    <div class="stats">
+      <div class="stat"><b>31%</b><span>of calls for half the sales</span></div>
+      <div class="stat"><b>48%</b><span>in list order</span></div>
+      <div class="stat"><b>41,188</b><span>real contacts</span></div>
+      <div class="stat"><b>8</b><span>tests</span></div>
+    </div>
+    <p class="basis">Last fifth of the contacts in date order, limited to the 4,888 clients the bank had never spoken to before. A logistic regression on the client, the campaign and the macro columns, scored by how much of the list it has to call to reach half the conversions.</p>
+    <p class="limits"><em>Limits</em>One bank, Portugal, 2008 to 2010, no cost data, and no control group, so this is response targeting and not uplift. A gradient-boosted model on the same features collapses out of regime (AUC 0.49 on cold clients) where the logistic one holds at 0.70, and the README says so.</p>
+    <p class="repo"><a href="https://github.com/Fahm12/bank-call-list">Repository</a> · <a href="https://fahm12.github.io/bank-call-list/">Live demo</a></p>
+  </article>
+
 <section id="more">
   <h2>Also here</h2>
   <ul class="more">
