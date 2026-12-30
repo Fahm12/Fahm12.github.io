@@ -198,7 +198,21 @@
   </article>
 
   <article class="card">
-    <h3><a href="https://github.com/Fahm12/retail-real">Retail demand forecasting on real invoices</a></h3>
+    <h3><a href="https://github.com/Fahm12/retail-sales-forecasting">Retail sales forecasting on a distributor's own exports</a></h3>
+    <p class="what">Ten weeks of a real Egyptian distributor's own sales and purchase exports, and the question behind them: how much of each SKU to hold, and when to buy. A learned model scored against the rules a buyer would use by hand, on a backtest that never lets a fold see its own answer, then turned into reorder points beside the levels the business already stores.</p>
+    <div class="stats">
+      <div class="stat"><b>0.718</b><span>WAPE, vs 0.906</span></div>
+      <div class="stat"><b>20.8%</b><span>lower error</span></div>
+      <div class="stat"><b>60 SKUs</b><span>73 days</span></div>
+      <div class="stat"><b>27</b><span>tests</span></div>
+    </div>
+    <p class="basis">Pooled WAPE and MASE over two 14-day folds, against the best simple baseline (7-day mean). On the untouched holdout window (29 November to 12 December 2026) the same model scores 0.746 against 0.890, 16.1% lower.</p>
+    <p class="limits"><em>Limits</em>Ten weeks and one distributor, the top 60 SKUs by revenue out of 1,124 items in the catalogue; the rest sell too rarely to forecast. WAPE 0.718 means the absolute error is 71.8% of the units actually sold, so this is good enough to set reorder points and not tight enough for day-by-day planning.</p>
+    <p class="repo"><a href="https://github.com/Fahm12/retail-sales-forecasting">Repository</a> · <a href="https://fahm12.github.io/retail-sales-forecasting/">Live dashboard</a></p>
+  </article>
+
+  <article class="card">
+    <h3><a href="https://github.com/Fahm12/retail-real">Retail demand forecasting on a public dataset (Online Retail II)</a></h3>
     <p class="what">A year of a UK wholesaler's real invoices, and the question a buyer actually asks: how much of each product to reorder. The model is scored against the rules a person would use by hand, on a backtest that never lets a fold see its own answer.</p>
     <div class="stats">
       <div class="stat"><b>0.938</b><span>WAPE, vs 1.003</span></div>
@@ -297,3 +311,4 @@
 </div>
 </body>
 </html>
+
