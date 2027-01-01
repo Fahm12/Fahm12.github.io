@@ -282,6 +282,20 @@
     <p class="repo"><a href="https://github.com/Fahm12/order-cancellation-risk">Repository</a> · <a href="https://fahm12.github.io/order-cancellation-risk/">Live demo</a></p>
   </article>
 
+  <article class="card">
+    <h3><a href="https://github.com/Fahm12/customer-churn">Which customers stop buying</a></h3>
+    <p class="what">A wholesaler's list is not one list. Some customers will order next week, some are drifting, and some have gone quiet without anyone noticing. This ranks them by the chance they stop, month by month, and measures it against sorting the list by days since the last order.</p>
+    <div class="stats">
+      <div class="stat"><b>77.9%</b><span>churners in the top 10% of the list</span></div>
+      <div class="stat"><b>68.3%</b><span>same list sorted by recency</span></div>
+      <div class="stat"><b>39,510</b><span>customer-months of repeat buyers</span></div>
+      <div class="stat"><b>6</b><span>tests</span></div>
+    </div>
+    <p class="basis">Repeat customers only, 90-day horizon, trained on the 11 monthly snapshots before January 2011 and tested on the 9 after it. Logistic regression beats gradient boosting here and both are in the table.</p>
+    <p class="limits"><em>Limits</em>Ranking by risk is the wrong list for a budget: the riskiest customers are the small ones, so the top 10% holds 5.9% of the money that walks away. Ranked by risk times spend the same top 10% holds 30.4%. A customer on holiday counts as churned, and it is one wholesaler, 2010 to 2011.</p>
+    <p class="repo"><a href="https://github.com/Fahm12/customer-churn">Repository</a> · <a href="https://fahm12.github.io/customer-churn/">Live demo</a></p>
+  </article>
+
 <section id="more">
   <h2>Also here</h2>
   <ul class="more">
